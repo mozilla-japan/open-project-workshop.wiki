@@ -2,6 +2,7 @@ Open Project Workshop @ Chu-o University
 
 ## Members
 Teachers:
+* https://github.com/chibitaki
 * https://github.com/chikoski
 * https://github.com/dynamis
 
