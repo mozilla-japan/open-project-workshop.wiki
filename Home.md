@@ -12,3 +12,6 @@ Students:
 * https://github.com/shun-dera
 * https://github.com/mucchin
 * https://github.com/hiro-utsunomiya
+* https://github.com/wakurufu
+* https://github.com/
+* https://github.com/
