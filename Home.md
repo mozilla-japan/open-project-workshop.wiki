@@ -1,5 +1,8 @@
 Open Project Workshop @ Chu-o University
 
+## Etheerpad (Realtime Shared Memo Pad)
+https://public.etherpad-mozilla.org/p/open-project-workshop
+
 ## Members
 Teachers:
 * https://github.com/chibitaki
